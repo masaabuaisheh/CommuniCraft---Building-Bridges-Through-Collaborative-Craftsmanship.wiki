@@ -18,10 +18,6 @@ Users can list available materials and tools, promoting resourcefulness and redu
 ### - Showcase and Sharing: 
 The platform facilitates sharing finished projects, fostering  community engagement, and inspiring others.
 
-## Other Features 
-
-
-
 # Technical Details:
 ## - Framework: Nodejs.
 The application is built using Node.js as its runtime environment, providing a solid and scalable framework for server-side software development. Furthermore, a number of libraries improve the codebase's effectiveness and functionality:
