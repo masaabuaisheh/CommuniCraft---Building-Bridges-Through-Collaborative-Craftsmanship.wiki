@@ -26,23 +26,23 @@ The platform facilitates sharing finished projects, fostering  community engagem
 ## - Framework: Nodejs.
 The application is built using Node.js as its runtime environment, providing a solid and scalable framework for server-side software development. Furthermore, a number of libraries improve the codebase's effectiveness and functionality:
 
-**Express:** A web application framework for Node.js that simplifies the process of building robust and scalable APIs.
+**- Express:** A web application framework for Node.js that simplifies the process of building robust and scalable APIs.
 
-**MySQL:** A widely-used relational database management system (RDBMS) known for its efficiency in handling structured data through SQL queries.
+**- MySQL:** A widely-used relational database management system (RDBMS) known for its efficiency in handling structured data through SQL queries.
 
-**Nodemon:** A utility that monitors for changes in the codebase and automatically restarts the server, streamlining the development process.
+**- Nodemon:** A utility that monitors for changes in the codebase and automatically restarts the server, streamlining the development process.
 
-**request:** Simplifies HTTP request handling in Node.js applications, providing a more user-friendly interface compared to Node's built-in http module.
+**- request:** Simplifies HTTP request handling in Node.js applications, providing a more user-friendly interface compared to Node's built-in http module.
 
-**jsonwebtoken:** Facilitates the generation and verification of JSON Web Tokens (JWT), enabling stateless authentication mechanisms.
+**- jsonwebtoken:** Facilitates the generation and verification of JSON Web Tokens (JWT), enabling stateless authentication mechanisms.
 
-**bcryptjs:** Facilitates secure password hashing, enhancing user data protection within the application.
+**- bcryptjs:** Facilitates secure password hashing, enhancing user data protection within the application.
 
-**body-parser:** Parses incoming request bodies in a middleware, simplifying data extraction from HTTP requests.
+**- body-parser:** Parses incoming request bodies in a middleware, simplifying data extraction from HTTP requests.
 
-**dotenv:** Manages environment variables from a '.env' file, ensuring sensitive configuration data remains secure and separate from code.
+**- dotenv:** Manages environment variables from a '.env' file, ensuring sensitive configuration data remains secure and separate from code.
 
-**cors:** Middleware for enabling Cross-Origin Resource Sharing (CORS) in Node.js applications, allowing secure communication between different domains.
+**- cors:** Middleware for enabling Cross-Origin Resource Sharing (CORS) in Node.js applications, allowing secure communication between different domains.
 
 ## - Database: MYSQL
 The application employs MySQL, a popular relational database system, to manage its data. MySQL offers a structured approach to storing and querying data through tables and SQL queries, providing scalability and reliability for data storage needs.
