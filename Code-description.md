@@ -39,3 +39,49 @@ This module consists of functions for managing materials within a project manage
 ### - userController.js
 The provided code module contains functions for user authentication, including registration, email verification, login, password reset, and logout. These functions interact with a database to handle user data securely, utilizing bcrypt for password hashing and JWT for authentication tokens. Additionally, the registration process generates a verification token, which is sent to users via email for email verification. Access to certain functionalities, such as registration and login, is restricted to authenticated users.
 
+# 5. routes
+### - userRoute.js
+This Express router defines various API endpoints for user authentication, user profile management, project management, material management, collaboration, task and comment management, and project administration, with middleware authentication using JWT tokens. These endpoints cover functionalities such as user registration, login, email verification, password reset, logout, project and user retrieval, project and user search, project showcasing, task and comment handling, material addition, retrieval, deletion, and purchase, as well as interaction with external APIs like OpenAI's GPT for chat functionality.
+
+*  **/register:** Endpoint for user registration.
+*  **/login:** Endpoint for user login.
+*  **/verify-email:** Endpoint for verifying user email after registration.
+*  **/reset-password:** Endpoint for resetting user password.
+*  **/logout:** Endpoint for user logout.
+*  **/showallprojects:** Endpoint to retrieve all projects (admin-only).
+*  **/showalluser:** Endpoint to retrieve all users (admin-only).
+*  **/deleteuser/:id:** Endpoint to delete a user by ID (admin-only).
+*  **/updeteprofile/:id:** Endpoint to update a user's profile by ID (admin-only).
+*  **/addOwner:** Endpoint to add a user as an owner (admin-only).
+*  **/searchuser/:id:** Endpoint to search for a user by ID (admin-only).
+*  **/searchproject/:id:** Endpoint to search for a project by ID (admin-only).
+*  **/updeteprofileuser:** Endpoint to update a user's profile (user-only).
+*  **/updeteprofileowner:** Endpoint to update an owner's profile (owner-only).
+*  **/getowner:** Endpoint to retrieve owner profile (owner-only).
+*  **/getadmin:** Endpoint to retrieve admin profile (admin-only).
+*  **/addproject:** Endpoint to add a new project (admin-only).
+*  **/getuser:** Endpoint to retrieve user profile (user-only).
+*  **/addMaterial:** Endpoint to add material (admin-only).
+*  **/getYourMaterial:** Endpoint to get materials added by the user (user-only).
+*  **/deleteYourMaterial:** Endpoint to delete materials added by the user (user-only).
+*  **/showAllVariableMaterials:** Endpoint to show all available materials (admin-only).
+*  **/buyMaterial:** Endpoint to buy material (user-only).
+*  **/projects:** Endpoint to get all projects (user-only).
+*  **/projects/skill/:skillId:** Endpoint to get projects by skill (user-only).
+*  **/projects/groupsize/:groupSize:** Endpoint to get projects by group size (user-only).
+*  **/projects/:projectId:** Endpoint to get project details by ID (user-only).
+*  **/projects/showcased:** Endpoint to get showcased projects (user-only).
+*  **/projects/:projectId/comments:** Endpoint to get comments for a project (user-only).
+*  **/projects/:projectId/tasks:** Endpoint to get tasks for a project (user-only).
+*  **/users/:userId:** Endpoint to get user profile by ID (user-only).
+*  **/users/:userId/skills:** Endpoint to get user skills by ID (user-only).
+*  **/collaborators/:projectId:** Endpoint to find potential collaborators for a project (user-only).
+*  **/projects/:projectId/tasks:** Endpoint to add a new task to a project (user-only).
+*  **/projects/:projectId/comments:** Endpoint to add a comment to a project (user-only).
+*  **/projects/:projectId/toggleShowcase:** Endpoint to toggle project showcase status (user-only).
+*  **/projects/:projectId/tasks/:taskId:** Endpoint to update a project task (user-only).
+*  **/chat:** Endpoint to interact with an external chatbot API.
+
+
+
+
