@@ -40,6 +40,8 @@ The application is built using Node.js as its runtime environment, providing a s
 
 **- cors:** Middleware for enabling Cross-Origin Resource Sharing (CORS) in Node.js applications, allowing secure communication between different domains.
 
+**- Nodemailer**: Integrates email sending functionality into the application, facilitating communication with users via email. This enables features such as email verification, password reset, enhancing user engagement and experience. Nodemailer's flexible API and support for various email services make it a versatile tool for handling email communication within Node.js applications.
+
 ## - Database: MYSQL
 The application employs MySQL, a popular relational database system, to manage its data. MySQL offers a structured approach to storing and querying data through tables and SQL queries, providing scalability and reliability for data storage needs.
 
