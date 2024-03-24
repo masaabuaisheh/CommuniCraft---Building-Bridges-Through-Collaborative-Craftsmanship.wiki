@@ -43,44 +43,43 @@ The code module provided comprises several functions dedicated to user authentic
 ### - userRoute.js
 This Express router defines various API endpoints for user authentication, user profile management, project management, material management, collaboration, task and comment management, and project administration, with middleware authentication using JWT tokens. These endpoints cover functionalities such as user registration, login, email verification, password reset, logout, project and user retrieval, project and user search, project showcasing, task and comment handling, material addition, retrieval, deletion, and purchase, as well as interaction with external APIs like OpenAI's GPT for chat functionality.
 
-*  **/register:** Endpoint for user registration.
-*  **/login:** Endpoint for user login.
-*  **/verify-email:** Endpoint for verifying user email after registration.
-*  **/reset-password:** Endpoint for resetting user password.
-*  **/logout:** Endpoint for user logout.
-*  **/showallprojects:** Endpoint to retrieve all projects (admin-only).
-*  **/showalluser:** Endpoint to retrieve all users (admin-only).
-*  **/deleteuser/:id:** Endpoint to delete a user by ID (admin-only).
-*  **/updeteprofile/:id:** Endpoint to update a user's profile by ID (admin-only).
-*  **/addOwner:** Endpoint to add a user as an owner (admin-only).
-*  **/searchuser/:id:** Endpoint to search for a user by ID (admin-only).
-*  **/searchproject/:id:** Endpoint to search for a project by ID (admin-only).
-*  **/updeteprofileuser:** Endpoint to update a user's profile (user-only).
-*  **/updeteprofileowner:** Endpoint to update an owner's profile (owner-only).
-*  **/getowner:** Endpoint to retrieve owner profile (owner-only).
-*  **/getadmin:** Endpoint to retrieve admin profile (admin-only).
-*  **/addproject:** Endpoint to add a new project (admin-only).
-*  **/getuser:** Endpoint to retrieve user profile (user-only).
-*  **/addMaterial:** Endpoint to add material (admin-only).
-*  **/getYourMaterial:** Endpoint to get materials added by the user (user-only).
-*  **/deleteYourMaterial:** Endpoint to delete materials added by the user (user-only).
-*  **/showAllVariableMaterials:** Endpoint to show all available materials (admin-only).
-*  **/buyMaterial:** Endpoint to buy material (user-only).
-*  **/projects:** Endpoint to get all projects (user-only).
-*  **/projects/skill/:skillId:** Endpoint to get projects by skill (user-only).
-*  **/projects/groupsize/:groupSize:** Endpoint to get projects by group size (user-only).
-*  **/projects/:projectId:** Endpoint to get project details by ID (user-only).
-*  **/projects/showcased:** Endpoint to get showcased projects (user-only).
-*  **/projects/:projectId/comments:** Endpoint to get comments for a project (user-only).
-*  **/projects/:projectId/tasks:** Endpoint to get tasks for a project (user-only).
-*  **/users/:userId:** Endpoint to get user profile by ID (user-only).
-*  **/users/:userId/skills:** Endpoint to get user skills by ID (user-only).
-*  **/collaborators/:projectId:** Endpoint to find potential collaborators for a project (user-only).
-*  **/projects/:projectId/tasks:** Endpoint to add a new task to a project (user-only).
-*  **/projects/:projectId/comments:** Endpoint to add a comment to a project (user-only).
-*  **/projects/:projectId/toggleShowcase:** Endpoint to toggle project showcase status (user-only).
-*  **/projects/:projectId/tasks/:taskId:** Endpoint to update a project task (user-only).
-*  **/chat:** Endpoint to interact with an external chatbot API.
+* **/register:** Endpoint for user registration.
+* **/login:** Endpoint for user login.
+* **/verify-email:** Endpoint for verifying user email.
+* **/reset-password:** Endpoint for resetting user password.
+* **/logout:** Endpoint for user logout.
+* **/showallprojects:** Endpoint for showing all projects (admin access).
+* **/showalluser:** Endpoint for showing all users (admin access).
+* **/deleteuser/:id:** Endpoint for deleting a user (admin access).
+* **/updeteprofile/:id:** Endpoint for updating a user profile (admin access).
+* **/addOwner:** Endpoint for adding an owner role to a user (admin access).
+* **/searchuser/:id:** Endpoint for searching for a user (admin access).
+* **/searchproject/:id:** Endpoint for searching for a project (admin access).
+* **/updeteprofileuser:** Endpoint for updating a user profile (user access).
+* **/updeteprofileowner:** Endpoint for updating an owner profile (owner access).
+* **/getowner:** Endpoint for getting owner details (owner access).
+* **/getadmin:** Endpoint for getting admin details (admin access).
+* **/getuser:** Endpoint for getting user details (user access).
+* **/addMaterial:** Endpoint for adding a material (user access).
+* **/getYourMaterial:** Endpoint for getting user's materials.
+* **/deleteYourMaterial:** Endpoint for deleting user's material.
+* **/showAllVariableMaterials:** Endpoint for showing all available materials.
+* **/buyMaterial:** Endpoint for buying a material.
+* **/projects/skill/:skillId:** Endpoint for getting projects by skill.
+* **/projects/groupsize/:groupSize:** Endpoint for getting projects by group size.
+* **/projects/:projectId:** Endpoint for getting project details.
+* **/projects/showcased:** Endpoint for getting showcased projects.
+* **/projects/:projectId/comments:** Endpoint for getting project comments.
+* **/projects/:projectId/tasks:** Endpoint for getting project tasks.
+* **/users/:userId:** Endpoint for getting user profile by ID.
+* **/users/:userId/skills:** Endpoint for getting user skills by ID.
+* **/collaborators/:projectId:** Endpoint for finding potential collaborators for a project.
+* **/projects/:projectId/tasks:** Endpoint for adding a new task to a project.
+* **/projects/:projectId/comments:** Endpoint for posting a comment on a project.
+* **/projects/:projectId/toggleShowcase:** Endpoint for toggling project showcase status.
+* **/projects/:projectId/tasks/:taskId:** Endpoint for updating a project task.
+* **/joinProject/:projectId:** Endpoint for joining a project.
+* **/chat:** Endpoint to interact with an external chatbot API.
 
 # 6. .env
 This repository relies on various environment variables for configuration, allowing customization of crucial settings for the application. These variables are utilized to establish connections, set ports, define the environment mode, and manage security-related aspects like JSON Web Token (JWT) secrets.
