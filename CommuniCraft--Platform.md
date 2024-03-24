@@ -18,6 +18,20 @@ Users can list available materials and tools, promoting resourcefulness and redu
 ### - Showcase and Sharing: 
 The platform facilitates sharing finished projects, fostering  community engagement, and inspiring others.
 
+## Additional Feature -User Authentication and Password Management
+
+### - User Registration:
+The register function handles user registration by validating input data, generating a random verification token, hashing the user's password, inserting user data into the database, and sending a verification email containing the token.
+### - Email Verification:
+The verifyEmail function verifies the user's email by updating the database with a verification message upon receiving a valid verification token via a query parameter.
+### - Logout
+The logout function invalidates the user's session token stored in the database upon logout, ensuring secure session management.
+### - User Login
+The login function handles user login by authenticating the user's credentials against the stored password hash, generating a JWT token upon successful authentication, updating the user's token and login status in the database, and sending back the token to the client for further authenticated requests.
+### - Password Reset
+The resetPassword function facilitates password reset functionality by generating a new random password, hashing it, updating the password hash in the database, and sending the new password to the user's email for further access.
+
+
 # Technical Details:
 ## - Framework: Nodejs.
 The application is built using Node.js as its runtime environment, providing a solid and scalable framework for server-side software development. Furthermore, a number of libraries improve the codebase's effectiveness and functionality:
